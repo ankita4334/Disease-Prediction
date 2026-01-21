@@ -1,0 +1,129 @@
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 80px;
+  padding: 0 80px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  z-index: 1000;
+  box-sizing: border-box;
+
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+.navbar.transparent {
+  background: transparent;
+  box-shadow: none;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  color: white;
+}
+
+ .navbar.solid {
+  background: linear-gradient(
+    to right,
+    rgb(58, 179, 226),
+    rgb(31, 187, 166)
+  );
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  color: #000;
+}
+
+
+
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  height: 130px; /* 130px is too big for navbar */
+  width: auto;
+  object-fit: contain;
+}
+
+.brand-name {
+  font-size: 1.45rem;
+  font-weight: 900;
+  color: white;
+  letter-spacing: 0.6px;
+
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+}
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 28px;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li {
+   font-size: 1.30rem;
+  position: relative;
+  color: white;
+  font-weight: 750;
+  cursor: pointer;
+  padding: 6px 0;
+  transition: color 0.3s ease;
+}
+
+.menu li::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  /* height: 2px; */
+  background-color: white;
+  transition: width 0.3s ease;
+}
+
+.menu li:hover::after {
+  width: 100%;
+}
+.nav-buttons .btn {
+  margin: 5px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;  /* pill shape */
+  cursor: pointer;
+  font-weight: 800;
+  font-size: 0.95rem;
+  color: white;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25); /* subtle shadow */
+}
+
+/* Login Button */
+.login-btn {
+  background: linear-gradient(135deg, #2998e2, #294e55);
+}
+
+.login-btn:hover ,.chatbot-btn:hover{
+  transform: translateY(-3px) scale(1.05); /* lift + grow */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35); /* stronger shadow */
+  background: linear-gradient(135deg, #8fbdf1, #21abd4); /* darker hover gradient */
+  
+}
+
+/* Chatbot Button */
+.chatbot-btn {
+  background: linear-gradient(135deg, #2196f3, #1e88e5);
+}
+
+/* .chatbot-btn:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+  background: linear-gradient(135deg, #1e88e5, #1976d2);
+} */

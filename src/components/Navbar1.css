@@ -1,0 +1,21 @@
+.navbarc {
+   height: 110px;
+  position: absolute;
+  top: 0;
+  width: 100%;
+  padding: 20px 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+   background: transparent;  /* KEY LINE */
+  z-index: 3;               /* above overlay */
+
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  font-size: 14px;
+}
